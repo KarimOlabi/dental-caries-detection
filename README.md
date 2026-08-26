@@ -75,4 +75,6 @@ Training hardware: NVIDIA RTX 4070 Laptop GPU (8 GB) — Stage 1 ≈ 13 min, Sta
 
 ## Author
 
+Final-year project by **Karim Olabi** and **Waad Hamoud** — Computer Engineering, University of Balamand (2026).
+
 **Karim Olabi** — [LinkedIn](https://www.linkedin.com/in/karimolabi) · karimnasrolabi@gmail.com
